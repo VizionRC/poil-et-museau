@@ -1,87 +1,83 @@
 {
   "site": "poiletmuseau.com",
-  "genere_le": "2026-11-23T22:33:06+00:00",
+  "genere_le": "2026-11-30T13:54:02+00:00",
   "source": "Cloudflare Web Analytics (sans cookie, toutes les visites)",
   "semaine": {
-    "debut": "2026-11-16",
-    "fin": "2026-11-22",
-    "visites": 71,
-    "pages_vues": 95,
+    "debut": "2026-11-23",
+    "fin": "2026-11-29",
+    "visites": 36,
+    "pages_vues": 41,
     "pages": [
       {
         "page": "/",
-        "vues": 31,
-        "visites": 22
+        "vues": 12,
+        "visites": 10
       },
       {
         "page": "/articles/sel-deglacage-pattes-chien",
         "vues": 8,
+        "visites": 6
+      },
+      {
+        "page": "/en/articles/why-do-dogs-like-to-sleep-near-you",
+        "vues": 3,
         "visites": 3
       },
       {
-        "page": "/chiens/conseils-produits",
+        "page": "/articles/choisir-nourriture-chien",
         "vues": 3,
+        "visites": 3
+      },
+      {
+        "page": "/en/dogs/behaviour",
+        "vues": 2,
         "visites": 2
       },
       {
-        "page": "/en/articles/why-does-your-dog-tilt-its-head",
-        "vues": 3,
-        "visites": 3
-      },
-      {
-        "page": "/articles/accessoires-utiles-maison-chien",
-        "vues": 3,
-        "visites": 3
-      },
-      {
-        "page": "/chats/comportement",
-        "vues": 3,
-        "visites": 3
-      },
-      {
-        "page": "/a-propos",
-        "vues": 3,
+        "page": "/articles/pourquoi-chien-penche-tete",
+        "vues": 2,
         "visites": 2
       },
       {
-        "page": "/en/articles/why-dogs-love-treats",
-        "vues": 3,
-        "visites": 3
+        "page": "/articles/pattes-chien-sentent-chips",
+        "vues": 1,
+        "visites": 1
       },
       {
-        "page": "/en/dogs/nutrition",
-        "vues": 3,
-        "visites": 3
+        "page": "/en/articles/cat-water-fountain-plastic-ceramic-or-stainless-steel",
+        "vues": 1,
+        "visites": 1
       },
       {
-        "page": "/articles/chat-boit-il-assez-deau",
-        "vues": 3,
-        "visites": 3
+        "page": "/produits/chats",
+        "vues": 1,
+        "visites": 0
+      },
+      {
+        "page": "/articles/fontaine-eau-chat-plastique-ceramique-acier-inoxydable",
+        "vues": 1,
+        "visites": 1
       }
     ],
     "sources": [
       {
         "source": "(accès direct)",
-        "visites": 47
-      },
-      {
-        "source": "www.facebook.com",
-        "visites": 8
-      },
-      {
-        "source": "www.google.com",
-        "visites": 7
+        "visites": 24
       },
       {
         "source": "m.facebook.com",
-        "visites": 6
+        "visites": 7
       },
       {
-        "source": "facebook.com",
+        "source": "www.facebook.com",
         "visites": 2
       },
       {
-        "source": "www.pinterest.com",
+        "source": "www.google.com",
+        "visites": 2
+      },
+      {
+        "source": "l.instagram.com",
         "visites": 1
       },
       {
@@ -91,139 +87,130 @@
     ],
     "pays": [
       {
-        "pays": "CN",
-        "visites": 27
+        "pays": "US",
+        "visites": 18
       },
       {
         "pays": "CA",
-        "visites": 26
+        "visites": 8
       },
       {
-        "pays": "US",
-        "visites": 16
+        "pays": "CN",
+        "visites": 5
       },
       {
-        "pays": "ET",
+        "pays": "BR",
         "visites": 1
       },
       {
-        "pays": "PK",
+        "pays": "TW",
+        "visites": 1
+      },
+      {
+        "pays": "PY",
+        "visites": 1
+      },
+      {
+        "pays": "OM",
+        "visites": 1
+      },
+      {
+        "pays": "MA",
         "visites": 1
       }
     ],
     "appareils": [
       {
-        "appareil": "mobile",
-        "visites": 48
-      },
-      {
         "appareil": "desktop",
-        "visites": 22
+        "visites": 19
       },
       {
-        "appareil": "tablet",
-        "visites": 1
+        "appareil": "mobile",
+        "visites": 17
       }
     ],
     "par_jour": [
       {
-        "date": "2026-11-16",
-        "visites": 14,
-        "pages_vues": 32
+        "date": "2026-11-23",
+        "visites": 7,
+        "pages_vues": 7
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-11-24",
+        "visites": 3,
+        "pages_vues": 4
+      },
+      {
+        "date": "2026-11-25",
         "visites": 11,
-        "pages_vues": 13
+        "pages_vues": 14
       },
       {
-        "date": "2026-11-18",
+        "date": "2026-11-26",
+        "visites": 6,
+        "pages_vues": 6
+      },
+      {
+        "date": "2026-11-27",
         "visites": 1,
         "pages_vues": 1
       },
       {
-        "date": "2026-11-19",
-        "visites": 4,
-        "pages_vues": 7
+        "date": "2026-11-28",
+        "visites": 3,
+        "pages_vues": 4
       },
       {
-        "date": "2026-11-20",
-        "visites": 23,
-        "pages_vues": 23
-      },
-      {
-        "date": "2026-11-21",
-        "visites": 14,
-        "pages_vues": 14
-      },
-      {
-        "date": "2026-11-22",
-        "visites": 4,
+        "date": "2026-11-29",
+        "visites": 5,
         "pages_vues": 5
       }
     ]
   },
   "semaine_precedente": {
-    "debut": "2026-11-09",
-    "fin": "2026-11-15",
-    "visites": 40,
-    "pages_vues": 270,
+    "debut": "2026-11-16",
+    "fin": "2026-11-22",
+    "visites": 80,
+    "pages_vues": 100,
     "pages": [
       {
         "page": "/",
-        "vues": 80,
+        "vues": 40,
+        "visites": 40
+      },
+      {
+        "page": "/articles/sel-deglacage-pattes-chien",
+        "vues": 30,
         "visites": 10
       },
       {
-        "page": "/chats",
-        "vues": 20,
-        "visites": 0
-      },
-      {
-        "page": "/chiens",
-        "vues": 20,
-        "visites": 10
-      },
-      {
-        "page": "/articles/choisir-nourriture-chien",
-        "vues": 20,
-        "visites": 0
-      },
-      {
-        "page": "/produits/chiens",
-        "vues": 20,
-        "visites": 0
-      },
-      {
-        "page": "/en/articles/why-does-your-dog-tilt-its-head",
+        "page": "/en/articles/dangerous-foods-for-dogs-and-cats",
         "vues": 10,
         "visites": 10
       },
       {
-        "page": "/a-propos",
-        "vues": 10,
-        "visites": 0
-      },
-      {
-        "page": "/en/articles/understanding-and-correcting-dog-behaviour",
+        "page": "/articles/chat-boit-il-assez-deau",
         "vues": 10,
         "visites": 10
       },
       {
-        "page": "/en/articles/why-do-cats-knead",
+        "page": "/articles/litiere-autonettoyante-chat",
         "vues": 10,
-        "visites": 0
-      },
-      {
-        "page": "/chats/comportement",
-        "vues": 10,
-        "visites": 0
+        "visites": 10
       }
     ],
     "sources": [
       {
         "source": "(accès direct)",
-        "visites": 40
+        "visites": 60
+      },
+      {
+        "source": "facebook.com",
+        "visites": 10
+      },
+      {
+        "source": "m.facebook.com",
+        "visites": 10
       },
       {
         "source": "poiletmuseau.com",
@@ -233,42 +220,52 @@
     "pays": [
       {
         "pays": "CA",
+        "visites": 40
+      },
+      {
+        "pays": "CN",
         "visites": 20
       },
       {
-        "pays": "VE",
-        "visites": 10
-      },
-      {
         "pays": "US",
-        "visites": 10
+        "visites": 20
       }
     ],
     "appareils": [
       {
-        "appareil": "desktop",
-        "visites": 30
+        "appareil": "mobile",
+        "visites": 60
       },
       {
-        "appareil": "mobile",
-        "visites": 10
+        "appareil": "desktop",
+        "visites": 20
       }
     ],
     "par_jour": [
       {
-        "date": "2026-11-10",
-        "visites": 10,
-        "pages_vues": 50
-      },
-      {
-        "date": "2026-11-14",
+        "date": "2026-11-16",
         "visites": 20,
-        "pages_vues": 150
+        "pages_vues": 30
       },
       {
-        "date": "2026-11-15",
+        "date": "2026-11-17",
         "visites": 10,
-        "pages_vues": 70
+        "pages_vues": 20
+      },
+      {
+        "date": "2026-11-19",
+        "visites": 10,
+        "pages_vues": 10
+      },
+      {
+        "date": "2026-11-20",
+        "visites": 20,
+        "pages_vues": 20
+      },
+      {
+        "date": "2026-11-21",
+        "visites": 20,
+        "pages_vues": 20
       }
     ]
   }

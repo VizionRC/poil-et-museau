@@ -1,0 +1,272 @@
+{
+  "site": "poiletmuseau.com",
+  "genere_le": "2026-11-30T13:54:02+00:00",
+  "source": "Cloudflare Web Analytics (sans cookie, toutes les visites)",
+  "semaine": {
+    "debut": "2026-11-23",
+    "fin": "2026-11-29",
+    "visites": 36,
+    "pages_vues": 41,
+    "pages": [
+      {
+        "page": "/",
+        "vues": 12,
+        "visites": 10
+      },
+      {
+        "page": "/articles/sel-deglacage-pattes-chien",
+        "vues": 8,
+        "visites": 6
+      },
+      {
+        "page": "/en/articles/why-do-dogs-like-to-sleep-near-you",
+        "vues": 3,
+        "visites": 3
+      },
+      {
+        "page": "/articles/choisir-nourriture-chien",
+        "vues": 3,
+        "visites": 3
+      },
+      {
+        "page": "/en/dogs/behaviour",
+        "vues": 2,
+        "visites": 2
+      },
+      {
+        "page": "/articles/pourquoi-chien-penche-tete",
+        "vues": 2,
+        "visites": 2
+      },
+      {
+        "page": "/articles/pattes-chien-sentent-chips",
+        "vues": 1,
+        "visites": 1
+      },
+      {
+        "page": "/en/articles/cat-water-fountain-plastic-ceramic-or-stainless-steel",
+        "vues": 1,
+        "visites": 1
+      },
+      {
+        "page": "/produits/chats",
+        "vues": 1,
+        "visites": 0
+      },
+      {
+        "page": "/articles/fontaine-eau-chat-plastique-ceramique-acier-inoxydable",
+        "vues": 1,
+        "visites": 1
+      }
+    ],
+    "sources": [
+      {
+        "source": "(accès direct)",
+        "visites": 24
+      },
+      {
+        "source": "m.facebook.com",
+        "visites": 7
+      },
+      {
+        "source": "www.facebook.com",
+        "visites": 2
+      },
+      {
+        "source": "www.google.com",
+        "visites": 2
+      },
+      {
+        "source": "l.instagram.com",
+        "visites": 1
+      },
+      {
+        "source": "poiletmuseau.com",
+        "visites": 0
+      }
+    ],
+    "pays": [
+      {
+        "pays": "US",
+        "visites": 18
+      },
+      {
+        "pays": "CA",
+        "visites": 8
+      },
+      {
+        "pays": "CN",
+        "visites": 5
+      },
+      {
+        "pays": "BR",
+        "visites": 1
+      },
+      {
+        "pays": "TW",
+        "visites": 1
+      },
+      {
+        "pays": "PY",
+        "visites": 1
+      },
+      {
+        "pays": "OM",
+        "visites": 1
+      },
+      {
+        "pays": "MA",
+        "visites": 1
+      }
+    ],
+    "appareils": [
+      {
+        "appareil": "desktop",
+        "visites": 19
+      },
+      {
+        "appareil": "mobile",
+        "visites": 17
+      }
+    ],
+    "par_jour": [
+      {
+        "date": "2026-11-23",
+        "visites": 7,
+        "pages_vues": 7
+      },
+      {
+        "date": "2026-11-24",
+        "visites": 3,
+        "pages_vues": 4
+      },
+      {
+        "date": "2026-11-25",
+        "visites": 11,
+        "pages_vues": 14
+      },
+      {
+        "date": "2026-11-26",
+        "visites": 6,
+        "pages_vues": 6
+      },
+      {
+        "date": "2026-11-27",
+        "visites": 1,
+        "pages_vues": 1
+      },
+      {
+        "date": "2026-11-28",
+        "visites": 3,
+        "pages_vues": 4
+      },
+      {
+        "date": "2026-11-29",
+        "visites": 5,
+        "pages_vues": 5
+      }
+    ]
+  },
+  "semaine_precedente": {
+    "debut": "2026-11-16",
+    "fin": "2026-11-22",
+    "visites": 80,
+    "pages_vues": 100,
+    "pages": [
+      {
+        "page": "/",
+        "vues": 40,
+        "visites": 40
+      },
+      {
+        "page": "/articles/sel-deglacage-pattes-chien",
+        "vues": 30,
+        "visites": 10
+      },
+      {
+        "page": "/en/articles/dangerous-foods-for-dogs-and-cats",
+        "vues": 10,
+        "visites": 10
+      },
+      {
+        "page": "/articles/chat-boit-il-assez-deau",
+        "vues": 10,
+        "visites": 10
+      },
+      {
+        "page": "/articles/litiere-autonettoyante-chat",
+        "vues": 10,
+        "visites": 10
+      }
+    ],
+    "sources": [
+      {
+        "source": "(accès direct)",
+        "visites": 60
+      },
+      {
+        "source": "facebook.com",
+        "visites": 10
+      },
+      {
+        "source": "m.facebook.com",
+        "visites": 10
+      },
+      {
+        "source": "poiletmuseau.com",
+        "visites": 0
+      }
+    ],
+    "pays": [
+      {
+        "pays": "CA",
+        "visites": 40
+      },
+      {
+        "pays": "CN",
+        "visites": 20
+      },
+      {
+        "pays": "US",
+        "visites": 20
+      }
+    ],
+    "appareils": [
+      {
+        "appareil": "mobile",
+        "visites": 60
+      },
+      {
+        "appareil": "desktop",
+        "visites": 20
+      }
+    ],
+    "par_jour": [
+      {
+        "date": "2026-11-16",
+        "visites": 20,
+        "pages_vues": 30
+      },
+      {
+        "date": "2026-11-17",
+        "visites": 10,
+        "pages_vues": 20
+      },
+      {
+        "date": "2026-11-19",
+        "visites": 10,
+        "pages_vues": 10
+      },
+      {
+        "date": "2026-11-20",
+        "visites": 20,
+        "pages_vues": 20
+      },
+      {
+        "date": "2026-11-21",
+        "visites": 20,
+        "pages_vues": 20
+      }
+    ]
+  }
+}
