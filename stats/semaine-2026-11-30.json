@@ -1,0 +1,232 @@
+{
+  "site": "poiletmuseau.com",
+  "genere_le": "2026-12-07T13:54:16+00:00",
+  "source": "Cloudflare Web Analytics (sans cookie, toutes les visites)",
+  "semaine": {
+    "debut": "2026-11-30",
+    "fin": "2026-12-06",
+    "visites": 19,
+    "pages_vues": 24,
+    "pages": [
+      {
+        "page": "/en/articles/why-do-dogs-like-to-sleep-near-you",
+        "vues": 6,
+        "visites": 6
+      },
+      {
+        "page": "/",
+        "vues": 4,
+        "visites": 4
+      },
+      {
+        "page": "/chiens/sante",
+        "vues": 2,
+        "visites": 0
+      },
+      {
+        "page": "/aliments-dangereux",
+        "vues": 2,
+        "visites": 2
+      },
+      {
+        "page": "/en/articles/should-you-brush-your-cats-teeth",
+        "vues": 2,
+        "visites": 2
+      },
+      {
+        "page": "/en/dogs/behaviour",
+        "vues": 1,
+        "visites": 1
+      },
+      {
+        "page": "/chats/comportement",
+        "vues": 1,
+        "visites": 0
+      },
+      {
+        "page": "/en/articles/how-to-choose-the-right-food-for-your-dog",
+        "vues": 1,
+        "visites": 1
+      },
+      {
+        "page": "/articles/brosser-dents-chat-soins-dentaires",
+        "vues": 1,
+        "visites": 0
+      },
+      {
+        "page": "/en/articles/dangerous-foods-for-dogs-and-cats",
+        "vues": 1,
+        "visites": 1
+      }
+    ],
+    "sources": [
+      {
+        "source": "(accès direct)",
+        "visites": 17
+      },
+      {
+        "source": "www.google.com",
+        "visites": 2
+      },
+      {
+        "source": "poiletmuseau.com",
+        "visites": 0
+      }
+    ],
+    "pays": [
+      {
+        "pays": "CN",
+        "visites": 6
+      },
+      {
+        "pays": "CA",
+        "visites": 6
+      },
+      {
+        "pays": "OM",
+        "visites": 1
+      },
+      {
+        "pays": "DO",
+        "visites": 1
+      },
+      {
+        "pays": "BR",
+        "visites": 1
+      },
+      {
+        "pays": "AR",
+        "visites": 1
+      },
+      {
+        "pays": "DZ",
+        "visites": 1
+      },
+      {
+        "pays": "VE",
+        "visites": 1
+      }
+    ],
+    "appareils": [
+      {
+        "appareil": "mobile",
+        "visites": 12
+      },
+      {
+        "appareil": "desktop",
+        "visites": 7
+      }
+    ],
+    "par_jour": [
+      {
+        "date": "2026-11-30",
+        "visites": 3,
+        "pages_vues": 3
+      },
+      {
+        "date": "2026-12-01",
+        "visites": 1,
+        "pages_vues": 1
+      },
+      {
+        "date": "2026-12-02",
+        "visites": 3,
+        "pages_vues": 3
+      },
+      {
+        "date": "2026-12-04",
+        "visites": 4,
+        "pages_vues": 4
+      },
+      {
+        "date": "2026-12-05",
+        "visites": 4,
+        "pages_vues": 9
+      },
+      {
+        "date": "2026-12-06",
+        "visites": 4,
+        "pages_vues": 4
+      }
+    ]
+  },
+  "semaine_precedente": {
+    "debut": "2026-11-23",
+    "fin": "2026-11-29",
+    "visites": 20,
+    "pages_vues": 40,
+    "pages": [
+      {
+        "page": "/",
+        "vues": 20,
+        "visites": 10
+      },
+      {
+        "page": "/articles/pourquoi-chat-fait-des-pattes",
+        "vues": 10,
+        "visites": 10
+      },
+      {
+        "page": "/produits/chats",
+        "vues": 10,
+        "visites": 0
+      }
+    ],
+    "sources": [
+      {
+        "source": "m.facebook.com",
+        "visites": 10
+      },
+      {
+        "source": "(accès direct)",
+        "visites": 10
+      },
+      {
+        "source": "poiletmuseau.com",
+        "visites": 0
+      }
+    ],
+    "pays": [
+      {
+        "pays": "US",
+        "visites": 20
+      },
+      {
+        "pays": "CA",
+        "visites": 0
+      }
+    ],
+    "appareils": [
+      {
+        "appareil": "desktop",
+        "visites": 10
+      },
+      {
+        "appareil": "mobile",
+        "visites": 10
+      }
+    ],
+    "par_jour": [
+      {
+        "date": "2026-11-23",
+        "visites": 10,
+        "pages_vues": 10
+      },
+      {
+        "date": "2026-11-24",
+        "visites": 0,
+        "pages_vues": 10
+      },
+      {
+        "date": "2026-11-25",
+        "visites": 10,
+        "pages_vues": 10
+      },
+      {
+        "date": "2026-11-28",
+        "visites": 0,
+        "pages_vues": 10
+      }
+    ]
+  }
+}
