@@ -1,0 +1,189 @@
+{
+  "site": "poiletmuseau.com",
+  "genere_le": "2026-12-14T13:54:08+00:00",
+  "source": "Cloudflare Web Analytics (sans cookie, toutes les visites)",
+  "semaine": {
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "visites": 18,
+    "pages_vues": 18,
+    "pages": [
+      {
+        "page": "/",
+        "vues": 9,
+        "visites": 9
+      },
+      {
+        "page": "/en/articles/why-do-dogs-like-to-sleep-near-you",
+        "vues": 5,
+        "visites": 5
+      },
+      {
+        "page": "/articles/regard-chat-signification-selon-situation",
+        "vues": 2,
+        "visites": 2
+      },
+      {
+        "page": "/articles/pourquoi-chiens-dormir-pres-humain",
+        "vues": 1,
+        "visites": 1
+      },
+      {
+        "page": "/articles/toiletter-chien-maison",
+        "vues": 1,
+        "visites": 1
+      }
+    ],
+    "sources": [
+      {
+        "source": "(accès direct)",
+        "visites": 14
+      },
+      {
+        "source": "www.google.com",
+        "visites": 2
+      },
+      {
+        "source": "bing.com",
+        "visites": 1
+      },
+      {
+        "source": "www.pinterest.com",
+        "visites": 1
+      }
+    ],
+    "pays": [
+      {
+        "pays": "CN",
+        "visites": 6
+      },
+      {
+        "pays": "CA",
+        "visites": 6
+      },
+      {
+        "pays": "US",
+        "visites": 4
+      },
+      {
+        "pays": "KR",
+        "visites": 1
+      },
+      {
+        "pays": "RE",
+        "visites": 1
+      }
+    ],
+    "appareils": [
+      {
+        "appareil": "mobile",
+        "visites": 13
+      },
+      {
+        "appareil": "desktop",
+        "visites": 5
+      }
+    ],
+    "par_jour": [
+      {
+        "date": "2026-12-07",
+        "visites": 3,
+        "pages_vues": 3
+      },
+      {
+        "date": "2026-12-08",
+        "visites": 7,
+        "pages_vues": 7
+      },
+      {
+        "date": "2026-12-09",
+        "visites": 1,
+        "pages_vues": 1
+      },
+      {
+        "date": "2026-12-10",
+        "visites": 2,
+        "pages_vues": 2
+      },
+      {
+        "date": "2026-12-11",
+        "visites": 3,
+        "pages_vues": 3
+      },
+      {
+        "date": "2026-12-13",
+        "visites": 2,
+        "pages_vues": 2
+      }
+    ]
+  },
+  "semaine_precedente": {
+    "debut": "2026-11-30",
+    "fin": "2026-12-06",
+    "visites": 20,
+    "pages_vues": 30,
+    "pages": [
+      {
+        "page": "/en/articles/how-to-choose-the-right-food-for-your-dog",
+        "vues": 10,
+        "visites": 10
+      },
+      {
+        "page": "/",
+        "vues": 10,
+        "visites": 10
+      },
+      {
+        "page": "/chats/sante",
+        "vues": 10,
+        "visites": 0
+      }
+    ],
+    "sources": [
+      {
+        "source": "www.google.com",
+        "visites": 10
+      },
+      {
+        "source": "(accès direct)",
+        "visites": 10
+      },
+      {
+        "source": "poiletmuseau.com",
+        "visites": 0
+      }
+    ],
+    "pays": [
+      {
+        "pays": "VE",
+        "visites": 10
+      },
+      {
+        "pays": "CA",
+        "visites": 10
+      }
+    ],
+    "appareils": [
+      {
+        "appareil": "desktop",
+        "visites": 10
+      },
+      {
+        "appareil": "mobile",
+        "visites": 10
+      }
+    ],
+    "par_jour": [
+      {
+        "date": "2026-12-02",
+        "visites": 10,
+        "pages_vues": 10
+      },
+      {
+        "date": "2026-12-05",
+        "visites": 10,
+        "pages_vues": 20
+      }
+    ]
+  }
+}
