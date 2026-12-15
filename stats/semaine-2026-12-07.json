@@ -1,6 +1,6 @@
 {
   "site": "poiletmuseau.com",
-  "genere_le": "2026-12-15T04:04:42+00:00",
+  "genere_le": "2026-12-15T08:30:11+00:00",
   "source": "Cloudflare Web Analytics (sans cookie, toutes les visites)",
   "semaine": {
     "debut": "2026-12-07",
@@ -54,24 +54,20 @@
     ],
     "pays": [
       {
-        "pays": "CN",
-        "visites": 6
+        "pays": "US",
+        "visites": 10
       },
       {
         "pays": "CA",
-        "visites": 6
-      },
-      {
-        "pays": "US",
-        "visites": 4
+        "visites": 10
       },
       {
         "pays": "KR",
-        "visites": 1
+        "visites": 10
       },
       {
         "pays": "RE",
-        "visites": 1
+        "visites": 10
       }
     ],
     "appareils": [
